@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Võ Thanh Đạt | Backend Developer Intern (AI-Native / Vibe Coding)",
+    "description": "Hồ sơ năng lực cá nhân của Võ Thanh Đạt - Thực tập sinh Lập trình Backend theo định hướng AI-Native / Vibe Coding tại Buôn Ma Thuột, Đắk Lắk."
+  },
+  "nav": {
+    "brand": "VO THANH DAT",
+    "role": "BACKEND INTERN",
+    "about": "Giới thiệu",
+    "skills": "Kỹ năng",
+    "experience": "Dự án",
+    "education": "Học vấn",
+    "contact": "Liên hệ",
+    "langToggle": "EN"
+  },
+  "hero": {
+    "status": "SẴN SÀNG NHẬN VIỆC TẠI BUÔN MA THUỘT",
+    "greeting": "XIN CHÀO, TÔI LÀ",
+    "name": "VÕ THANH ĐẠT",
+    "title": "Thực tập sinh Lập trình Backend",
+    "subtitle": "AI-Native & Vibe Coding Engineer",
+    "summary": "Sinh viên năm cuối chuyên ngành Ứng dụng Phần mềm (GPA 3.3/4.0), kết hợp nền tảng hướng đối tượng vững chắc với AI Coding Agents để tối ưu hóa quy trình xây dựng hệ thống Backend, dịch vụ dữ liệu và kiểm thử tự động.",
+    "ctaProject": "Xem dự án tiêu biểu",
+    "ctaContact": "Liên hệ trực tiếp",
+    "scrollHint": "CUỘN ĐỂ KHÁM PHÁ"
+  },
+  "metrics": {
+    "gpa": "3.3 / 4.0",
+    "gpaLabel": "Điểm tích lũy (GPA)",
+    "users": "~100",
+    "usersLabel": "Người dùng thực tế Fast Snap Tik",
+    "approach": "AI-Native",
+    "approachLabel": "Tư duy Vibe Coding & DevOps",
+    "graduation": "11/2027",
+    "graduationLabel": "Dự kiến tốt nghiệp"
+  },
+  "about": {
+    "tag": "[ 01 // TỔNG QUAN NĂNG LỰC ]",
+    "title": "Mục tiêu nghề nghiệp & Tư duy kỹ thuật",
+    "paragraph1": "Tôi theo đuổi định hướng phát triển phần mềm hiện đại theo tư duy AI-Native / Vibe Coding: kết hợp nền tảng lập trình hướng đối tượng vững chắc (Java/Kotlin, C#, Python) và cơ sở dữ liệu (MySQL, SQLite) với AI Coding Agents nhằm rút ngắn tối đa thời gian xây dựng hệ thống Backend và dịch vụ xử lý dữ liệu.",
+    "paragraph2": "Có kinh nghiệm thực chiến trong thiết kế kiến trúc bóc tách dữ liệu, xử lý luồng HTTP/JSON, quản trị hạ tầng web và kiểm soát chất lượng mã nguồn bằng kiểm thử tự động (Unit Testing JUnit 4) cùng quy trình CI/CD GitHub Actions. Mong muốn gia nhập đội ngũ kỹ thuật tại Buôn Ma Thuột để phát triển logic nghiệp vụ, tối ưu cơ sở dữ liệu và hiệu năng hệ thống cho doanh nghiệp."
+  },
+  "skills": {
+    "tag": "[ 02 // NĂNG LỰC CHUYÊN MÔN ]",
+    "title": "Hệ thống kỹ năng & Công nghệ",
+    "categories": [
+      {
+        "id": "vibe-coding",
+        "title": "Vibe Coding & AI-Assisted Engineering",
+        "description": "Lập trình cộng tác cùng AI Coding Agents, Prompt & Context Engineering, tự động hóa kiểm thử (AI-Driven Testing), sinh nguyên mẫu API tốc độ cao.",
+        "tags": ["AI Agents", "Prompt Engineering", "Rapid Prototyping", "Automated Testing", "Code Refactoring"]
+      },
+      {
+        "id": "languages",
+        "title": "Ngôn ngữ lập trình",
+        "description": "Nền tảng vững chắc về lập trình hướng đối tượng, xử lý dữ liệu và logic hệ thống.",
+        "tags": ["Java", "Kotlin", "C#", "Python", "SQL", "JavaScript"]
+      },
+      {
+        "id": "backend-data",
+        "title": "Backend, Cơ sở dữ liệu & Dữ liệu",
+        "description": "Thiết kế và tối ưu cơ sở dữ liệu, xử lý luồng HTTP/API, kiến trúc bóc tách media và tác vụ bất đồng bộ.",
+        "tags": ["MySQL", "Room (SQLite)", "HTTP / REST API", "JSON Parsing", "OkHttp", "Android WebView", "WorkManager"]
+      },
+      {
+        "id": "devops-testing",
+        "title": "Kiểm thử, DevOps & Công cụ",
+        "description": "Quy trình kiểm thử tự động, tích hợp liên tục và giám sát hệ thống theo chuẩn công nghiệp.",
+        "tags": ["Git", "GitHub", "GitHub Actions (CI/CD)", "JUnit 4", "JSONL Logging", "Code Review"]
+      },
+      {
+        "id": "infrastructure",
+        "title": "Hạ tầng Web & Kiến thức bổ trợ",
+        "description": "Quản trị định tuyến tên miền, tối ưu bộ nhớ đệm, bảo mật mạng và nền tảng giao diện.",
+        "tags": ["Cloudflare DNS", "SSL / TLS", "Edge Caching", "WordPress CMS", "HTML5", "CSS3"]
+      }
+    ]
+  },
+  "projects": {
+    "tag": "[ 03 // DỰ ÁN THỰC CHIẾN ]",
+    "title": "Các dự án nổi bật đã triển khai",
+    "items": [
+      {
+        "id": "fast-snap-tik",
+        "index": "01",
+        "title": "Fast Snap Tik",
+        "subtitle": "Ứng dụng tải video và hình ảnh đa nền tảng không dấu chìm",
+        "role": "Trưởng nhóm (4 thành viên) & Kỹ sư Kiến trúc / Logic cốt lõi",
+        "repoUrl": "https://github.com/dat14082009/Fast-Snap-Tik-App-In-Android",
+        "repoLabel": "Xem mã nguồn GitHub",
+        "stack": ["Kotlin", "Java", "OkHttp", "Android WebView", "WorkManager", "Room (SQLite)", "JUnit 4", "GitHub Actions", "Jetpack Compose", "AI Agents"],
+        "achievements": [
+          "Ứng dụng quy trình Vibe Coding với AI Coding Agents xuyên suốt chu kỳ phát triển, nhanh chóng hiện thực hóa logic, tái cấu trúc mã và sinh bộ kiểm thử tự động JUnit 4.",
+          "Thiết kế kiến trúc bóc tách dữ liệu lõi với RoutingExtractor và FallbackExtractor, kết hợp WebView ẩn và OkHttp trích xuất luồng media gốc từ TikTok và Douyin trên CDN.",
+          "Xử lý tác vụ ngầm đa luồng qua WorkManager, tổ chức lưu trữ cục bộ bằng Room Database và tích hợp ghi log chẩn đoán định dạng JSONL.",
+          "Thiết lập CI/CD pipeline trên GitHub Actions tự động kiểm thử và đóng gói APK; điều phối 4 thành viên theo chuẩn Git Workflow.",
+          "Sản phẩm vận hành ổn định thực tế với ~100 người dùng, xử lý mượt mà video chất lượng cao, âm thanh (MP3/M4A) và bài đăng nhiều hình ảnh."
+        ]
+      },
+      {
+        "id": "phonefromchina",
+        "index": "02",
+        "title": "phonefromchina.io.vn",
+        "subtitle": "Website danh mục, so sánh thông số và đánh giá công nghệ",
+        "role": "Quản trị Cơ sở dữ liệu & Hệ thống Web (Dự án cá nhân)",
+        "domain": "phonefromchina.io.vn",
+        "stack": ["MySQL", "WordPress", "JavaScript", "HTML5/CSS3", "Cloudflare DNS", "SSL", "Google Analytics", "Rank Math SEO"],
+        "achievements": [
+          "Tổ chức và quản trị cơ sở dữ liệu MySQL, tùy biến mã nguồn xử lý phục vụ chuyên trang danh mục, so sánh thông số và đánh giá thiết bị di động.",
+          "Cấu hình hệ thống định tuyến tên miền, chứng chỉ SSL và bộ nhớ đệm (caching) qua Cloudflare DNS nhằm tăng tốc độ phản hồi và giảm tải máy chủ.",
+          "Triển khai Technical SEO, tích hợp Google Search Console và Google Analytics để theo dõi chỉ số truy cập và hành vi người dùng."
+        ]
+      }
+    ]
+  },
+  "education": {
+    "tag": "[ 04 // HỌC VẤN & BẰNG CẤP ]",
+    "title": "Quá trình đào tạo",
+    "school": "Cao đẳng FPT Tây Nguyên (FPT Polytechnic)",
+    "major": "Chuyên ngành Ứng dụng Phần mềm",
+    "status": "Sinh viên năm cuối",
+    "graduation": "Dự kiến tốt nghiệp: 11/2027",
+    "gpa": "Điểm trung bình tích lũy (GPA): 3.3 / 4.0",
+    "details": "Được đào tạo bài bản về cấu trúc dữ liệu, giải thuật, lập trình hướng đối tượng, cơ sở dữ liệu quan hệ, quy trình phát triển phần mềm Agile/Scrum và kiểm thử phần mềm."
+  },
+  "contact": {
+    "tag": "[ 05 // KẾT NỐI ]",
+    "title": "Sẵn sàng trao đổi cơ hội thực tập",
+    "description": "Tôi đang tìm kiếm vị trí Thực tập sinh Backend Developer tại Buôn Ma Thuột để mang tư duy AI-Native và năng lực xử lý dữ liệu phục vụ sự phát triển của doanh nghiệp.",
+    "location": "Buôn Ma Thuột, Đắk Lắk",
+    "phone": "0326 225 941",
+    "email": "datvt14082009@gmail.com",
+    "github": "github.com/dat14082009",
+    "githubUrl": "https://github.com/dat14082009",
+    "sendEmail": "Gửi email trực tiếp",
+    "callPhone": "Gọi điện thoại"
+  },
+  "footer": {
+    "copyright": "Bản quyền 2026 Võ Thanh Đạt. Thiết kế theo phong cách Kinetic Swiss-Tech.",
+    "version": "Phiên bản 1.0.0 (Build 1)",
+    "authorTag": "Author: Claude (Anthropic)"
+  }
+}

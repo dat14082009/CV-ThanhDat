@@ -1,0 +1,13 @@
+{
+  "name": "vo-thanh-dat-cv",
+  "version": "1.0.0",
+  "description": "Personal CV Website for Vo Thanh Dat - Backend Developer Intern",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/verify.js",
+    "pack": "node scripts/pack.js"
+  },
+  "author": "Vo Thanh Dat",
+  "license": "ISC"
+}

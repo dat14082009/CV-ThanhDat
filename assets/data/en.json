@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Vo Thanh Dat | Backend Developer Intern (AI-Native / Vibe Coding)",
+    "description": "Professional profile of Vo Thanh Dat - Backend Developer Intern driven by AI-Native / Vibe Coding methodology, based in Buon Ma Thuot, Dak Lak."
+  },
+  "nav": {
+    "brand": "VO THANH DAT",
+    "role": "BACKEND INTERN",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Projects",
+    "education": "Education",
+    "contact": "Contact",
+    "langToggle": "VI"
+  },
+  "hero": {
+    "status": "AVAILABLE FOR INTERNSHIP IN BUON MA THUOT",
+    "greeting": "HELLO, I AM",
+    "name": "VO THANH DAT",
+    "title": "Backend Developer Intern",
+    "subtitle": "AI-Native & Vibe Coding Engineer",
+    "summary": "Senior student majoring in Software Applications (GPA 3.3/4.0), integrating object-oriented fundamentals with AI Coding Agents to accelerate backend architecture, data pipelines, and automated testing.",
+    "ctaProject": "View Featured Projects",
+    "ctaContact": "Contact Directly",
+    "scrollHint": "SCROLL TO EXPLORE"
+  },
+  "metrics": {
+    "gpa": "3.3 / 4.0",
+    "gpaLabel": "Cumulative GPA",
+    "users": "~100",
+    "usersLabel": "Real Users on Fast Snap Tik",
+    "approach": "AI-Native",
+    "approachLabel": "Vibe Coding & DevOps Mindset",
+    "graduation": "11/2027",
+    "graduationLabel": "Expected Graduation"
+  },
+  "about": {
+    "tag": "[ 01 // OVERVIEW & PROFILE ]",
+    "title": "Career Objective & Technical Mindset",
+    "paragraph1": "I specialize in modern software engineering with an AI-Native / Vibe Coding approach: combining solid object-oriented fundamentals (Java/Kotlin, C#, Python) and databases (MySQL, SQLite) with AI Coding Agents to drastically shorten development lifecycles for backend services and data-processing systems.",
+    "paragraph2": "Experienced in data extraction architectures, HTTP/JSON stream processing, web infrastructure management, and AI-assisted code quality control via automated unit testing (JUnit 4) and CI/CD pipelines (GitHub Actions). Seeking a Backend Developer Intern position in Buon Ma Thuot to build business logic, optimize databases, and enhance system performance."
+  },
+  "skills": {
+    "tag": "[ 02 // TECHNICAL MATRIX ]",
+    "title": "Skills & Technological Stack",
+    "categories": [
+      {
+        "id": "vibe-coding",
+        "title": "Vibe Coding & AI-Assisted Engineering",
+        "description": "Pair programming with AI Coding Agents, Prompt & Context Engineering, automated testing generation, rapid API and logic prototyping.",
+        "tags": ["AI Agents", "Prompt Engineering", "Rapid Prototyping", "Automated Testing", "Code Refactoring"]
+      },
+      {
+        "id": "languages",
+        "title": "Programming Languages",
+        "description": "Strong foundation in object-oriented design, data structures, and system logic.",
+        "tags": ["Java", "Kotlin", "C#", "Python", "SQL", "JavaScript"]
+      },
+      {
+        "id": "backend-data",
+        "title": "Backend, Database & Data Processing",
+        "description": "Database design and query optimization, HTTP/API protocols, media scraping architectures, and background thread execution.",
+        "tags": ["MySQL", "Room (SQLite)", "HTTP / REST API", "JSON Parsing", "OkHttp", "Android WebView", "WorkManager"]
+      },
+      {
+        "id": "devops-testing",
+        "title": "Testing, DevOps & Tooling",
+        "description": "Automated testing workflows, continuous integration, and production diagnostic logging.",
+        "tags": ["Git", "GitHub", "GitHub Actions (CI/CD)", "JUnit 4", "JSONL Logging", "Code Review"]
+      },
+      {
+        "id": "infrastructure",
+        "title": "Web Infrastructure & Supporting Foundations",
+        "description": "Domain DNS routing, SSL security, edge caching, content management systems, and web standards.",
+        "tags": ["Cloudflare DNS", "SSL / TLS", "Edge Caching", "WordPress CMS", "HTML5", "CSS3"]
+      }
+    ]
+  },
+  "projects": {
+    "tag": "[ 03 // FEATURED PROJECTS ]",
+    "title": "Production & Practical Engineering",
+    "items": [
+      {
+        "id": "fast-snap-tik",
+        "index": "01",
+        "title": "Fast Snap Tik",
+        "subtitle": "Cross-platform Video and Image Downloader (No Watermark)",
+        "role": "Team Lead (4 members) & Core Architecture/Logic Engineer",
+        "repoUrl": "https://github.com/dat14082009/Fast-Snap-Tik-App-In-Android",
+        "repoLabel": "View GitHub Repository",
+        "stack": ["Kotlin", "Java", "OkHttp", "Android WebView", "WorkManager", "Room (SQLite)", "JUnit 4", "GitHub Actions", "Jetpack Compose", "AI Agents"],
+        "achievements": [
+          "Applied Vibe Coding with AI Coding Agents across development cycles to prototype logic, refactor code, and generate JUnit 4 unit tests.",
+          "Engineered core data extraction with RoutingExtractor and FallbackExtractor, pairing hidden WebView with OkHttp to extract pristine media from TikTok and Douyin CDNs.",
+          "Handled multi-threaded background downloads via WorkManager, local storage using Room Database, and diagnostic tracking with JSONL logging.",
+          "Constructed GitHub Actions CI/CD workflows for automated build and APK packaging; coordinated 4 members under Git Workflow and Code Reviews.",
+          "Operational product serving ~100 active users, seamlessly handling high-resolution video, audio (MP3/M4A), and multi-image galleries."
+        ]
+      },
+      {
+        "id": "phonefromchina",
+        "index": "02",
+        "title": "phonefromchina.io.vn",
+        "subtitle": "Tech Catalog, Specification Comparison & Device Review Site",
+        "role": "Database Administrator & Web Systems Engineer (Personal Project)",
+        "domain": "phonefromchina.io.vn",
+        "stack": ["MySQL", "WordPress", "JavaScript", "HTML5/CSS3", "Cloudflare DNS", "SSL", "Google Analytics", "Rank Math SEO"],
+        "achievements": [
+          "Organized and administered MySQL database, customized server-side rendering logic for cataloging and smartphone benchmarking.",
+          "Configured DNS routing, SSL certificates, and edge caching through Cloudflare DNS to minimize server latency and maximize throughput.",
+          "Implemented Technical SEO, integrating Google Search Console and Google Analytics for organic traffic analytics."
+        ]
+      }
+    ]
+  },
+  "education": {
+    "tag": "[ 04 // EDUCATION & ACADEMICS ]",
+    "title": "Academic Background",
+    "school": "FPT Polytechnic Tay Nguyen",
+    "major": "Software Applications",
+    "status": "Senior Student",
+    "graduation": "Expected Graduation: 11/2027",
+    "gpa": "Cumulative GPA: 3.3 / 4.0",
+    "details": "Rigorous training in Data Structures & Algorithms, OOP, Relational Databases, Agile/Scrum software development, and Software Testing."
+  },
+  "contact": {
+    "tag": "[ 05 // CONNECT ]",
+    "title": "Open for Internship Opportunities",
+    "description": "Seeking a Backend Developer Intern position in Buon Ma Thuot to apply AI-Native development and data-processing capabilities to enterprise systems.",
+    "location": "Buon Ma Thuot, Dak Lak, Vietnam",
+    "phone": "0326 225 941",
+    "email": "datvt14082009@gmail.com",
+    "github": "github.com/dat14082009",
+    "githubUrl": "https://github.com/dat14082009",
+    "sendEmail": "Send Direct Email",
+    "callPhone": "Call Telephone"
+  },
+  "footer": {
+    "copyright": "Copyright 2026 Vo Thanh Dat. Engineered in Kinetic Swiss-Tech discipline.",
+    "version": "Version 1.0.0 (Build 1)",
+    "authorTag": "Author: Claude (Anthropic)"
+  }
+}

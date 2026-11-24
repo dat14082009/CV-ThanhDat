@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">Võ Thanh Đạt | Backend Developer Intern (AI-Native / Vibe Coding)</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Hồ sơ năng lực cá nhân của Võ Thanh Đạt - Thực tập sinh Lập trình Backend theo định hướng AI-Native / Vibe Coding tại Buôn Ma Thuột, Đắk Lắk.">
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+
+  <!-- Tech Interactive Background Canvas -->
+  <canvas id="tech-canvas"></canvas>
+
+  <!-- Sticky Technical Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-wrapper">
+        <span class="brand-monogram">VD</span>
+        <div class="brand-meta">
+          <span class="brand-name" data-i18n="nav.brand">VO THANH DAT</span>
+          <span class="brand-role" data-i18n="nav.role">BACKEND INTERN</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">Giới thiệu</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Kỹ năng</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav.experience">Dự án</a></li>
+          <li><a href="#education" class="nav-link" data-i18n="nav.education">Học vấn</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="lang-toggle-btn" class="lang-btn" aria-label="Toggle Language">
+          <span class="lang-indicator">EN</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-status-pill reveal-init">
+          <span class="status-dot"></span>
+          <span data-i18n="hero.status">SẴN SÀNG NHẬN VIỆC TẠI BUÔN MA THUỘT</span>
+        </div>
+
+        <div class="hero-greeting reveal-init delay-100" data-i18n="hero.greeting">XIN CHÀO, TÔI LÀ</div>
+        <h1 class="hero-title reveal-init delay-200" data-i18n="hero.name">VÕ THANH ĐẠT</h1>
+        <div class="hero-subtitle reveal-init delay-200" data-i18n="hero.subtitle">AI-Native & Vibe Coding Engineer</div>
+        <p class="hero-summary reveal-init delay-300" data-i18n="hero.summary">
+          Sinh viên năm cuối chuyên ngành Ứng dụng Phần mềm (GPA 3.3/4.0), kết hợp nền tảng hướng đối tượng vững chắc với AI Coding Agents để tối ưu hóa quy trình xây dựng hệ thống Backend, dịch vụ dữ liệu và kiểm thử tự động.
+        </p>
+
+        <div class="hero-cta-group reveal-init delay-300">
+          <a href="#projects" class="btn btn-primary magnetic-target">
+            <span data-i18n="hero.ctaProject">Xem dự án tiêu biểu</span>
+            <span class="arrow-icon">&#x2197;</span>
+          </a>
+          <a href="#contact" class="btn btn-secondary magnetic-target">
+            <span data-i18n="hero.ctaContact">Liên hệ trực tiếp</span>
+            <span class="arrow-icon">&#x2197;</span>
+          </a>
+        </div>
+
+        <!-- Metrics Grid -->
+        <div class="metrics-grid reveal-init delay-400">
+          <div class="metric-card">
+            <div class="metric-value" data-i18n="metrics.gpa">3.3 / 4.0</div>
+            <div class="metric-label" data-i18n="metrics.gpaLabel">Điểm tích lũy (GPA)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" data-i18n="metrics.users">~100</div>
+            <div class="metric-label" data-i18n="metrics.usersLabel">Người dùng thực tế Fast Snap Tik</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" data-i18n="metrics.approach">AI-Native</div>
+            <div class="metric-label" data-i18n="metrics.approachLabel">Tư duy Vibe Coding & DevOps</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" data-i18n="metrics.graduation">11/2027</div>
+            <div class="metric-label" data-i18n="metrics.graduationLabel">Dự kiến tốt nghiệp</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="section-header reveal-init">
+          <div class="section-tag" data-i18n="about.tag">[ 01 // TỔNG QUAN NĂNG LỰC ]</div>
+          <h2 class="section-title" data-i18n="about.title">Mục tiêu nghề nghiệp & Tư duy kỹ thuật</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal-init">
+            <p data-i18n="about.paragraph1">
+              Tôi theo đuổi định hướng phát triển phần mềm hiện đại theo tư duy AI-Native / Vibe Coding: kết hợp nền tảng lập trình hướng đối tượng vững chắc (Java/Kotlin, C#, Python) và cơ sở dữ liệu (MySQL, SQLite) với AI Coding Agents nhằm rút ngắn tối đa thời gian xây dựng hệ thống Backend và dịch vụ xử lý dữ liệu.
+            </p>
+            <p data-i18n="about.paragraph2">
+              Có kinh nghiệm thực chiến trong thiết kế kiến trúc bóc tách dữ liệu, xử lý luồng HTTP/JSON, quản trị hạ tầng web và kiểm soát chất lượng mã nguồn bằng kiểm thử tự động (Unit Testing JUnit 4) cùng quy trình CI/CD GitHub Actions. Mong muốn gia nhập đội ngũ kỹ thuật tại Buôn Ma Thuột để phát triển logic nghiệp vụ, tối ưu cơ sở dữ liệu và hiệu năng hệ thống cho doanh nghiệp.
+            </p>
+          </div>
+
+          <div class="about-highlight-box reveal-init delay-100">
+            <ul class="about-meta-list">
+              <li class="about-meta-item">
+                <span class="meta-key">Vị trí</span>
+                <span class="meta-val">Backend Developer Intern</span>
+              </li>
+              <li class="about-meta-item">
+                <span class="meta-key">Địa điểm</span>
+                <span class="meta-val">Buôn Ma Thuột, Đắk Lắk</span>
+              </li>
+              <li class="about-meta-item">
+                <span class="meta-key">Chuyên ngành</span>
+                <span class="meta-val">Ứng dụng Phần mềm</span>
+              </li>
+              <li class="about-meta-item">
+                <span class="meta-key">Trường</span>
+                <span class="meta-val">Cao đẳng FPT Tây Nguyên</span>
+              </li>
+              <li class="about-meta-item">
+                <span class="meta-key">Điểm GPA</span>
+                <span class="meta-val">3.3 / 4.0</span>
+              </li>
+              <li class="about-meta-item">
+                <span class="meta-key">Tốt nghiệp</span>
+                <span class="meta-val">11/2027</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section id="skills" class="section-block">
+      <div class="container">
+        <div class="section-header reveal-init">
+          <div class="section-tag" data-i18n="skills.tag">[ 02 // NĂNG LỰC CHUYÊN MÔN ]</div>
+          <h2 class="section-title" data-i18n="skills.title">Hệ thống kỹ năng & Công nghệ</h2>
+        </div>
+
+        <div id="skills-container" class="skills-grid reveal-init">
+          <!-- Dynamically populated by i18n.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="section-header reveal-init">
+          <div class="section-tag" data-i18n="projects.tag">[ 03 // DỰ ÁN THỰC CHIẾN ]</div>
+          <h2 class="section-title" data-i18n="projects.title">Các dự án nổi bật đã triển khai</h2>
+        </div>
+
+        <div id="projects-container" class="projects-list reveal-init">
+          <!-- Dynamically populated by i18n.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-block">
+      <div class="container">
+        <div class="section-header reveal-init">
+          <div class="section-tag" data-i18n="education.tag">[ 04 // HỌC VẤN & BẰNG CẤP ]</div>
+          <h2 class="section-title" data-i18n="education.title">Quá trình đào tạo</h2>
+        </div>
+
+        <div class="education-card reveal-init">
+          <div class="education-header">
+            <div>
+              <div class="school-name" data-i18n="education.school">Cao đẳng FPT Tây Nguyên (FPT Polytechnic)</div>
+              <div class="major-name" data-i18n="education.major">Chuyên ngành Ứng dụng Phần mềm</div>
+            </div>
+            <span class="gpa-pill" data-i18n="education.gpa">GPA: 3.3 / 4.0</span>
+          </div>
+          <div class="project-role-badge" style="margin-bottom: 16px;" data-i18n="education.graduation">Dự kiến tốt nghiệp: 11/2027</div>
+          <p class="education-details" data-i18n="education.details">
+            Được đào tạo bài bản về cấu trúc dữ liệu, giải thuật, lập trình hướng đối tượng, cơ sở dữ liệu quan hệ, quy trình phát triển phần mềm Agile/Scrum và kiểm thử phần mềm.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="section-header reveal-init">
+          <div class="section-tag" data-i18n="contact.tag">[ 05 // KẾT NỐI ]</div>
+          <h2 class="section-title" data-i18n="contact.title">Sẵn sàng trao đổi cơ hội thực tập</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal-init">
+            <p style="font-size: 17px; color: var(--ink-secondary); line-height: 1.8; margin-bottom: 32px;" data-i18n="contact.description">
+              Tôi đang tìm kiếm vị trí Thực tập sinh Backend Developer tại Buôn Ma Thuột để mang tư duy AI-Native và năng lực xử lý dữ liệu phục vụ sự phát triển của doanh nghiệp.
+            </p>
+            <div class="hero-cta-group">
+              <a href="mailto:datvt14082009@gmail.com" class="btn btn-primary magnetic-target">
+                <span data-i18n="contact.sendEmail">Gửi email trực tiếp</span>
+                <span class="arrow-icon">&#x2197;</span>
+              </a>
+              <a href="tel:0326225941" class="btn btn-secondary magnetic-target">
+                <span data-i18n="contact.callPhone">Gọi điện thoại</span>
+                <span class="arrow-icon">&#x2197;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-info-list reveal-init delay-100">
+            <a href="mailto:datvt14082009@gmail.com" class="contact-info-card">
+              <span class="contact-label">Email</span>
+              <span class="contact-val" data-i18n="contact.email">datvt14082009@gmail.com</span>
+            </a>
+            <a href="tel:0326225941" class="contact-info-card">
+              <span class="contact-label">Điện thoại</span>
+              <span class="contact-val" data-i18n="contact.phone">0326 225 941</span>
+            </a>
+            <a href="https://github.com/dat14082009" target="_blank" rel="noopener noreferrer" class="contact-info-card">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-val" data-i18n="contact.github">github.com/dat14082009</span>
+            </a>
+            <div class="contact-info-card" style="cursor: default;">
+              <span class="contact-label">Khu vực</span>
+              <span class="contact-val" data-i18n="contact.location">Buôn Ma Thuột, Đắk Lắk</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Technical Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy" data-i18n="footer.copyright">
+        Bản quyền 2026 Võ Thanh Đạt. Thiết kế theo phong cách Kinetic Swiss-Tech.
+      </div>
+      <div class="footer-telemetry">
+        <span data-i18n="footer.version">Phiên bản 1.0.0 (Build 1)</span> | <span data-i18n="footer.authorTag">Author: Claude (Anthropic)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts (ES Modules) -->
+  <script type="module" src="assets/js/app.js"></script>
+
+</body>
+</html>
+<!--
+// ------------------------------------------------------------
+// Owner: Võ Thanh Đạt
+// Author: Claude (Anthropic)
+// ------------------------------------------------------------
+-->
